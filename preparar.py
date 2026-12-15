@@ -130,11 +130,11 @@ TEMA = '''
     private fun primaveraTemaInicial() {
         val prefs = getSharedPreferences("primavera", MODE_PRIVATE)
         if (prefs.getBoolean("tema_listo", false)) return
-        baseConfig.isSystemThemeEnabled = false
-        baseConfig.backgroundColor = 0xFFFAF7F0.toInt()
-        baseConfig.textColor = 0xFF2F3138.toInt()
-        baseConfig.primaryColor = 0xFFD9642B.toInt()
-        baseConfig.accentColor = 0xFF4E8C3A.toInt()
+        config.isSystemThemeEnabled = false
+        config.backgroundColor = 0xFFFAF7F0.toInt()
+        config.textColor = 0xFF2F3138.toInt()
+        config.primaryColor = 0xFFD9642B.toInt()
+        config.accentColor = 0xFF4E8C3A.toInt()
         prefs.edit().putBoolean("tema_listo", true).apply()
     }
 '''
